@@ -1,16 +1,20 @@
 {
-  "checked_at_utc": "2026-12-01T03:10:14.504362+00:00",
+  "checked_at_utc": "2026-12-02T11:19:14.842125+00:00",
   "bike": {
     "station": "Carroll St & Columbia St",
     "station_id": "66de44ba-0aca-11e7-82f6-3863bb44ef7c",
-    "ebikes": 11,
-    "total_bikes": 38,
-    "last_reported": 1796094530,
+    "ebikes": 13,
+    "total_bikes": 36,
+    "last_reported": 1796210229,
     "is_renting": true,
     "alternative": null
   },
-  "weather": null,
-  "errors": [
-    "Weather: <urlopen error _ssl.c:994: The handshake operation timed out>"
-  ]
+  "weather": {
+    "temperature_f": 35.5,
+    "feels_like_f": 29.3,
+    "conditions": "Overcast",
+    "observed_time": "2026-12-02T06:15",
+    "source": "Open-Meteo current model conditions"
+  },
+  "errors": []
 }
