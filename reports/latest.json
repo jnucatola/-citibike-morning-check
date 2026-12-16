@@ -1,19 +1,19 @@
 {
-  "checked_at_utc": "2026-12-16T06:06:37.058447+00:00",
+  "checked_at_utc": "2026-12-16T21:23:37.591476+00:00",
   "bike": {
     "station": "Carroll St & Columbia St",
     "station_id": "66de44ba-0aca-11e7-82f6-3863bb44ef7c",
-    "ebikes": 22,
-    "total_bikes": 34,
-    "last_reported": 1797401007,
+    "ebikes": 3,
+    "total_bikes": 11,
+    "last_reported": 1797456126,
     "is_renting": true,
     "alternative": null
   },
   "weather": {
-    "temperature_f": 52.1,
-    "feels_like_f": 50.8,
-    "conditions": "Light drizzle",
-    "observed_time": "2026-12-16T01:00",
+    "temperature_f": 36.0,
+    "feels_like_f": 22.4,
+    "conditions": "Overcast",
+    "observed_time": "2026-12-16T16:15",
     "source": "Open-Meteo current model conditions"
   },
   "errors": []
