@@ -1,19 +1,24 @@
 {
-  "checked_at_utc": "2026-12-17T18:03:08.770191+00:00",
+  "checked_at_utc": "2026-12-18T17:52:48.969777+00:00",
   "bike": {
     "station": "Carroll St & Columbia St",
     "station_id": "66de44ba-0aca-11e7-82f6-3863bb44ef7c",
-    "ebikes": 1,
-    "total_bikes": 13,
-    "last_reported": 1797530427,
+    "ebikes": 0,
+    "total_bikes": 9,
+    "last_reported": 1797616261,
     "is_renting": true,
-    "alternative": null
+    "alternative": {
+      "name": "President St & Henry St",
+      "ebikes": 1,
+      "straight_line_m": 303,
+      "google_walking_directions": "https://www.google.com/maps/dir/?api=1&origin=40.6830456%2C-74.00348559&destination=40.6828003%2C-73.99990419&travelmode=walking"
+    }
   },
   "weather": {
-    "temperature_f": 41.1,
-    "feels_like_f": 35.6,
+    "temperature_f": 42.3,
+    "feels_like_f": 36.2,
     "conditions": "Clear",
-    "observed_time": "2026-12-17T13:00",
+    "observed_time": "2026-12-18T12:45",
     "source": "Open-Meteo current model conditions"
   },
   "errors": []
