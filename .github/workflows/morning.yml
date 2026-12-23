@@ -1,8 +1,5 @@
 name: Citi Bike morning report
 on:
-  schedule:
-    - cron: '43 7 * * 1-5'
-      timezone: 'America/New_York'
   workflow_dispatch:
 permissions:
   contents: write
