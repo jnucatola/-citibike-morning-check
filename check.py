@@ -220,20 +220,20 @@ def send_iphone_push(bike, weather, errors):
     if not (8 <= len(topic) <= 128 and all(c.isascii() and (c.isalnum() or c in '-_') for c in topic)):
         raise ValueError('NTFY_TOPIC must be 8-128 characters: letters, digits, - or _')
     if bike:
-        message = f"Carroll & Columbia: {bike['ebikes']} e-bike(s); {bike['total_bikes']} total bikes."
+        message = f"{STATION_NAME}: {bike['ebikes']} e-bike(s); {bike['total_bikes']} total bikes."
         if bike['ebikes'] == 0:
             alt = bike.get('alternative')
             message += (f" Closest with e-bikes: {alt['name']} ({alt['ebikes']}), "
                         f"~{alt['straight_line_m']}m straight-line." if alt else
                         " No verified alternative found.")
     else:
-        message = "Carroll & Columbia e-bike inventory could not be verified."
+        message = f"{STATION_NAME} e-bike inventory could not be verified."
     if weather:
         message += (f" Weather: {weather['temperature_f']}°F, "
                     f"feels {weather['feels_like_f']}°F; {weather['conditions']}.")
     if errors:
         message += " Some live data could not be retrieved."
-    headers = {'Title': 'Citi Bike morning report', 'Priority': 'default',
+    headers = {'Title': 'Citi Bike report', 'Priority': 'default',
                'Content-Type': 'text/plain; charset=utf-8'}
     if bike and bike['ebikes'] == 0 and bike.get('alternative'):
         headers['Click'] = bike['alternative']['google_walking_directions']
